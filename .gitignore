@@ -4,19 +4,24 @@ __pycache__/
 build/
 dist/
 wheels/
-*.egg-info
+*.egg-info/
 
 # Virtual environment
 .venv/
 
-# CIFAR-10 dataset
+# Datasets
 ass2/data/
 
-# CNN checkpoints
+# Model checkpoints
 ass2/checkpoints_cnn/
-
-# PyTorch model files
+checkpoints/
 *.pth
+*.pt
+*.safetensors
 
 # Sensitive files
 github-recovery-codes.txt
+.env
+
+# macOS files
+.DS_Store

@@ -1,0 +1,23 @@
+{
+    "SFT": {
+        "Exact Match": 0.325,
+        "Prefix Rate": 0.0,
+        "Ending Rate": 0.05,
+        "Format Compliance": 0.0,
+        "Average Reward": -2.5
+    },
+    "RL V1": {
+        "Exact Match": 0.3,
+        "Prefix Rate": 0.0,
+        "Ending Rate": 0.025,
+        "Format Compliance": 0.0,
+        "Average Reward": -2.825
+    },
+    "RL V3": {
+        "Exact Match": 0.3,
+        "Prefix Rate": 0.0,
+        "Ending Rate": 0.05,
+        "Format Compliance": 0.0,
+        "Average Reward": -2.675
+    }
+}

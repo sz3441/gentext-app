@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.git/
+.DS_Store
+checkpoints/
+results/
